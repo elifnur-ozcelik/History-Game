@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local tooling, logs and temporary files
+.claude/
+_workspace/
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Office lock files and source spreadsheets
+~$*
+*.xlsx
